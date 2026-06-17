@@ -1,0 +1,9 @@
+# Logisim backup / autosave files
+*.circ~
+*.circ.bak
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
